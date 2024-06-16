@@ -1,8 +1,8 @@
-*Structure of commit messages:*
+**Structure of commit messages:**
 
-[<type>]() [<subject>](): [<description>]()
+(type) (subject): (description)
 
-**Type**
+***Type***
 - feat: Commits, that adds or remove a new feature
 - fix: Commits, that fixes a bug
 - refactor: Commits, that rewrite/restructure your code, however does not change any API behaviour
@@ -14,8 +14,8 @@
 - ops:  Commits, that affect operational components like infrastructure, deployment, backup, recovery, ...
 - chore: Miscellaneous commits e.g. modifying .gitignore
 
-**Subject**
+***Subject***
 - File or part of software, which is changed/updated
 
-**Description**
+***Description***
 Description of the change which is commited
