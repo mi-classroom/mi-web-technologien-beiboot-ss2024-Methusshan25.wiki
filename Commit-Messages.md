@@ -18,4 +18,4 @@
 - File or part of software, which is changed/updated
 
 ***Description***
-Description of the change which is commited
+- Description of the change which is commited
