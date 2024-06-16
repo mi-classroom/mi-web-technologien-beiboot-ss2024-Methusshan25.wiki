@@ -1,6 +1,6 @@
 *Structure of commit messages:*
 
-<type> <subject>: <description>
+(<type>) (<subject>): (<description>)
 
 **Type**
 - feat: Commits, that adds or remove a new feature
